@@ -1,13 +1,13 @@
 Bron: https://opendata.ndw.nu/actueel_beeld.xml.gz
-Records per type: {'RoadOrCarriagewayOrLaneManagement': 708, 'VehicleObstruction': 90, 'SpeedManagement': 82, 'ReroutingManagement': 59, 'GeneralObstruction': 16, 'Accident': 9, 'GeneralNetworkManagement': 6, 'AbnormalTraffic': 2, 'PoorEnvironmentConditions': 1}
+Records per type: {'RoadOrCarriagewayOrLaneManagement': 666, 'SpeedManagement': 73, 'VehicleObstruction': 46, 'ReroutingManagement': 48, 'GeneralNetworkManagement': 2, 'Accident': 3, 'AbnormalTraffic': 1, 'PoorEnvironmentConditions': 1, 'GeneralObstruction': 1}
 Filter: TYPES=['AbnormalTraffic', 'Accident'] WEGEN=alle BBOX=heel NL
-Items in feed: 11
+Items in feed: 4
 
 Voorbeeld van het eerste record van dit type (ruwe XML):
-<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/situationRecordExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:Accident" id="NDW06_2afa6ca3-6983-41fa-b5d9-b4f5d8d3cd0c_1" version="3">
-  <ns0:situationRecordCreationReference>RWS03_754552_1</ns0:situationRecordCreationReference>
-  <ns0:situationRecordCreationTime>2026-11-29T17:51:22.514925536Z</ns0:situationRecordCreationTime>
-  <ns0:situationRecordVersionTime>2026-11-29T17:52:32.468770711Z</ns0:situationRecordVersionTime>
+<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/situationRecordExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:Accident" id="NDW06_940dce02-dc08-4cf4-812f-40c575012acb_1" version="2">
+  <ns0:situationRecordCreationReference>RWS03_754697_1</ns0:situationRecordCreationReference>
+  <ns0:situationRecordCreationTime>2026-11-29T23:46:24.479058922Z</ns0:situationRecordCreationTime>
+  <ns0:situationRecordVersionTime>2026-11-29T23:48:32.216218839Z</ns0:situationRecordVersionTime>
   <ns0:probabilityOfOccurrence>certain</ns0:probabilityOfOccurrence>
   <ns0:safetyRelatedMessage>true</ns0:safetyRelatedMessage>
   <ns0:source>
@@ -20,7 +20,7 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
   <ns0:validity>
     <ns2:validityStatus>definedByValidityTimeSpec</ns2:validityStatus>
     <ns2:validityTimeSpecification>
-      <ns2:overallStartTime>2026-11-29T17:51:22.514925536Z</ns2:overallStartTime>
+      <ns2:overallStartTime>2026-11-29T23:46:24.479058922Z</ns2:overallStartTime>
     </ns2:validityTimeSpecification>
   </ns0:validity>
   <ns0:locationReference xsi:type="loc:PointLocation">
@@ -30,10 +30,10 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
       </ns3:carriageway>
     </ns3:supplementaryPositionalDescription>
     <ns3:pointByCoordinates>
-      <ns3:bearing>46</ns3:bearing>
+      <ns3:bearing>27</ns3:bearing>
       <ns3:pointCoordinates>
-        <ns3:latitude>51.202682</ns3:latitude>
-        <ns3:longitude>6.00056</ns3:longitude>
+        <ns3:latitude>51.733128</ns3:latitude>
+        <ns3:longitude>4.633483</ns3:longitude>
       </ns3:pointCoordinates>
     </ns3:pointByCoordinates>
     <ns3:alertCPoint xsi:type="loc:AlertCMethod4Point">
@@ -46,10 +46,10 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
       </ns3:alertCDirection>
       <ns3:alertCMethod4PrimaryPointLocation>
         <ns3:alertCLocation>
-          <ns3:specificLocation>21764</ns3:specificLocation>
+          <ns3:specificLocation>7612</ns3:specificLocation>
         </ns3:alertCLocation>
         <ns3:offsetDistance>
-          <ns3:offsetDistance>1200</ns3:offsetDistance>
+          <ns3:offsetDistance>4500</ns3:offsetDistance>
         </ns3:offsetDistance>
       </ns3:alertCMethod4PrimaryPointLocation>
     </ns3:alertCPoint>
