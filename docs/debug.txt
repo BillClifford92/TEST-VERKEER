@@ -1,12 +1,12 @@
 Bron: https://opendata.ndw.nu/actueel_beeld.xml.gz
-Records per type: {'RoadOrCarriagewayOrLaneManagement': 673, 'VehicleObstruction': 120, 'SpeedManagement': 77, 'Accident': 6, 'ReroutingManagement': 44, 'GeneralObstruction': 20, 'AbnormalTraffic': 10, 'GeneralNetworkManagement': 7}
+Records per type: {'VehicleObstruction': 68, 'RoadOrCarriagewayOrLaneManagement': 606, 'SpeedManagement': 76, 'ReroutingManagement': 44, 'Accident': 5, 'GeneralObstruction': 9, 'GeneralNetworkManagement': 4, 'AbnormalTraffic': 1}
 Filter: TYPES=['AbnormalTraffic', 'Accident'] WEGEN=alle BBOX=heel NL
-Items in feed: 16
+Items in feed: 6
 
 Voorbeeld van het eerste record van dit type (ruwe XML):
-<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/situationRecordExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:Accident" id="NDW06_27097d3e-0851-482d-a2f5-9977cb8972cc_1" version="2">
-  <ns0:situationRecordCreationTime>2026-12-05T12:33:41.603693522Z</ns0:situationRecordCreationTime>
-  <ns0:situationRecordVersionTime>2026-12-05T12:36:33.968702761Z</ns0:situationRecordVersionTime>
+<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/situationRecordExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:Accident" id="NDW06_63f2795f-92ad-4cfa-9575-db726030376a_1" version="3">
+  <ns0:situationRecordCreationTime>2026-12-05T20:30:42.181570904Z</ns0:situationRecordCreationTime>
+  <ns0:situationRecordVersionTime>2026-12-05T20:55:45.863175302Z</ns0:situationRecordVersionTime>
   <ns0:probabilityOfOccurrence>certain</ns0:probabilityOfOccurrence>
   <ns0:safetyRelatedMessage>true</ns0:safetyRelatedMessage>
   <ns0:source>
@@ -19,7 +19,7 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
   <ns0:validity>
     <ns2:validityStatus>definedByValidityTimeSpec</ns2:validityStatus>
     <ns2:validityTimeSpecification>
-      <ns2:overallStartTime>2026-12-05T12:33:41.603693522Z</ns2:overallStartTime>
+      <ns2:overallStartTime>2026-12-05T20:30:42.181570904Z</ns2:overallStartTime>
     </ns2:validityTimeSpecification>
   </ns0:validity>
   <ns0:locationReference xsi:type="loc:PointLocation">
@@ -29,10 +29,10 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
       </ns3:carriageway>
     </ns3:supplementaryPositionalDescription>
     <ns3:pointByCoordinates>
-      <ns3:bearing>60</ns3:bearing>
+      <ns3:bearing>325</ns3:bearing>
       <ns3:pointCoordinates>
-        <ns3:latitude>52.073997</ns3:latitude>
-        <ns3:longitude>4.3967595</ns3:longitude>
+        <ns3:latitude>51.913</ns3:latitude>
+        <ns3:longitude>5.487834</ns3:longitude>
       </ns3:pointCoordinates>
     </ns3:pointByCoordinates>
     <ns3:alertCPoint xsi:type="loc:AlertCMethod4Point">
@@ -45,10 +45,10 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
       </ns3:alertCDirection>
       <ns3:alertCMethod4PrimaryPointLocation>
         <ns3:alertCLocation>
-          <ns3:specificLocation>9205</ns3:specificLocation>
+          <ns3:specificLocation>13602</ns3:specificLocation>
         </ns3:alertCLocation>
         <ns3:offsetDistance>
-          <ns3:offsetDistance>374</ns3:offsetDistance>
+          <ns3:offsetDistance>200</ns3:offsetDistance>
         </ns3:offsetDistance>
       </ns3:alertCMethod4PrimaryPointLocation>
     </ns3:alertCPoint>
@@ -56,7 +56,7 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
   <ns0:_situationRecordExtension>
     <ns0:situationRecordExtended>
       <ns4:observationDetermination>
-        <ns4:persistenceEvidenceLevel>80</ns4:persistenceEvidenceLevel>
+        <ns4:persistenceEvidenceLevel>40</ns4:persistenceEvidenceLevel>
         <ns4:persistenceDeterminationType>managedByAutomation</ns4:persistenceDeterminationType>
       </ns4:observationDetermination>
       <ns4:observationReport>
