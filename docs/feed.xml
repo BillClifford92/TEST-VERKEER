@@ -4,7 +4,7 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Sun, 06 Dec 2026 18:50:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:50:05 +0000</lastBuildDate>
 <ttl>10</ttl>
 <item>
 <title>Onbekende weg | 2,1 km | +5 min</title>
@@ -12,20 +12,6 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">NLRWS_0005568882_1</guid>
 <pubDate>Thu, 26 Nov 2026 08:57:25 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_6c0baef7-7feb-4bf6-a227-8cdb9da09a12_1</guid>
-<pubDate>Sun, 06 Dec 2026 18:38:30 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_cb3d5462-37b0-4281-8224-d5400221faf6_1</guid>
-<pubDate>Sun, 06 Dec 2026 18:30:33 +0000</pubDate>
 </item>
 </channel>
 </rss>
