@@ -4,14 +4,14 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Sat, 12 Dec 2026 07:57:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:43:10 +0000</lastBuildDate>
 <ttl>10</ttl>
 <item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
+<title>Onbekende weg | 3,2 km | +30 min</title>
+<description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_74c82e6c-66cf-4966-803d-aeb754fa0049_1</guid>
-<pubDate>Sat, 12 Dec 2026 07:35:24 +0000</pubDate>
+<guid isPermaLink="false">NLRWS_0005598356_1</guid>
+<pubDate>Sat, 12 Dec 2026 22:35:21 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -56,13 +56,6 @@
 <pubDate>Mon, 30 Nov 2026 02:48:44 +0000</pubDate>
 </item>
 <item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_ab87665d-f9bc-413d-8851-f71c03de3971_2</guid>
-<pubDate>Sat, 12 Dec 2026 07:49:30 +0000</pubDate>
-</item>
-<item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
@@ -80,15 +73,15 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_28f49489-c256-4be4-a7b6-a18173136c2a_1</guid>
-<pubDate>Sat, 12 Dec 2026 07:41:34 +0000</pubDate>
+<guid isPermaLink="false">NDW06_1aefcd22-3dd2-4567-a0e9-c6e2244c638a_1</guid>
+<pubDate>Sat, 12 Dec 2026 22:42:33 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_82520274-b46c-4503-86e9-572fc8212ef8_1</guid>
-<pubDate>Sat, 12 Dec 2026 07:31:30 +0000</pubDate>
+<guid isPermaLink="false">NDW06_27cd57b8-c215-4346-bbdc-b515523155d6_1</guid>
+<pubDate>Sat, 12 Dec 2026 23:05:34 +0000</pubDate>
 </item>
 </channel>
 </rss>
