@@ -1,84 +1,70 @@
 Bron: https://opendata.ndw.nu/actueel_beeld.xml.gz
-Records per type: {'VehicleObstruction': 213, 'RoadOrCarriagewayOrLaneManagement': 342, 'AbnormalTraffic': 78, 'SpeedManagement': 71, 'GeneralObstruction': 20, 'ReroutingManagement': 31, 'GeneralNetworkManagement': 7, 'Accident': 15}
+Records per type: {'RoadOrCarriagewayOrLaneManagement': 320, 'SpeedManagement': 84, 'ReroutingManagement': 57, 'VehicleObstruction': 70, 'GeneralObstruction': 18, 'GeneralNetworkManagement': 6, 'Accident': 4, 'AbnormalTraffic': 8}
 Filter: TYPES=['AbnormalTraffic', 'Accident'] WEGEN=alle BBOX=heel NL
-Items in feed: 93
+Items in feed: 12
 
 Voorbeeld van het eerste record van dit type (ruwe XML):
-<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:AbnormalTraffic" id="NLRWS_0005597630_1" version="9">
-  <ns0:situationRecordCreationReference>52b1afda-8ddd-49ce-b432-f6d47c121a6c</ns0:situationRecordCreationReference>
-  <ns0:situationRecordCreationTime>2026-12-11T15:41:27.406448Z</ns0:situationRecordCreationTime>
-  <ns0:situationRecordVersionTime>2026-12-11T15:50:16.955682Z</ns0:situationRecordVersionTime>
+<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/situationRecordExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:Accident" id="NDW06_74c82e6c-66cf-4966-803d-aeb754fa0049_1" version="3">
+  <ns0:situationRecordCreationReference>RWS03_762730_1,RWS02_REC_82396</ns0:situationRecordCreationReference>
+  <ns0:situationRecordCreationTime>2026-12-12T07:35:24.038626848Z</ns0:situationRecordCreationTime>
+  <ns0:situationRecordVersionTime>2026-12-12T07:50:01.650243821Z</ns0:situationRecordVersionTime>
   <ns0:probabilityOfOccurrence>certain</ns0:probabilityOfOccurrence>
+  <ns0:safetyRelatedMessage>true</ns0:safetyRelatedMessage>
   <ns0:source>
     <ns2:sourceName>
       <ns2:values>
-        <ns2:value lang="nl">NLRWS</ns2:value>
+        <ns2:value lang="nl">NDW</ns2:value>
       </ns2:values>
     </ns2:sourceName>
   </ns0:source>
   <ns0:validity>
     <ns2:validityStatus>definedByValidityTimeSpec</ns2:validityStatus>
     <ns2:validityTimeSpecification>
-      <ns2:overallStartTime>2026-12-11T15:41:27.406448Z</ns2:overallStartTime>
-      <ns2:validPeriod>
-        <ns2:startOfPeriod>2026-12-11T15:41:27.406448Z</ns2:startOfPeriod>
-      </ns2:validPeriod>
+      <ns2:overallStartTime>2026-12-12T07:35:24.038626848Z</ns2:overallStartTime>
     </ns2:validityTimeSpecification>
   </ns0:validity>
-  <ns0:impact>
-    <ns0:delays>
-      <ns0:delayBand>betweenTenMinutesAndThirtyMinutes</ns0:delayBand>
-      <ns0:delayTimeValue>674.0</ns0:delayTimeValue>
-    </ns0:delays>
-  </ns0:impact>
-  <ns0:locationReference xsi:type="loc:ItineraryByIndexedLocations">
-    <ns3:locationContainedInItinerary index="0">
-      <ns3:location xsi:type="loc:LinearLocation">
-        <ns3:supplementaryPositionalDescription>
-          <ns3:carriageway>
-            <ns3:carriageway>mainCarriageway</ns3:carriageway>
-          </ns3:carriageway>
-        </ns3:supplementaryPositionalDescription>
-        <ns3:gmlLineString srsName="WGS 84">
-          <ns3:posList>51.752805 5.620888 51.753457 5.621707 51.754266 5.622633 51.755012 5.623406 51.755681 5.624041 51.756265 5.624552 51.757257 5.62533 51.758071 5.625895 51.758797 5.626343 51.759743 5.626855 51.760811 5.627342 51.772823 5.632209 51.77423 5.632817 51.774973 5.63321 51.775394 5.63346 51.776425 5.63416 51.777077 5.634662 51.777464 5.634985 51.778058 5.635523 51.778429 5.635887 51.778979 5.636457 51.779605 5.63716 51.78004 5.637689 51.780545 5.638355 51.78112 5.639166 51.781593 5.639892 51.781975 5.640518 51.782418 5.641296 51.782995 5.642403 51.783489 5.643444 51.788634 5.654891 51.78985 5.657359 51.79009 5.657787 51.790467 5.658422 51.790983 5.659229 51.791667 5.660204</ns3:posList>
-        </ns3:gmlLineString>
-      </ns3:location>
-    </ns3:locationContainedInItinerary>
-    <ns3:locationContainedInItinerary index="1">
-      <ns3:location xsi:type="loc:SingleRoadLinearLocation">
-        <ns3:supplementaryPositionalDescription>
-          <ns3:carriageway>
-            <ns3:carriageway>mainCarriageway</ns3:carriageway>
-          </ns3:carriageway>
-        </ns3:supplementaryPositionalDescription>
-        <ns3:alertCLinear xsi:type="loc:AlertCMethod4Linear">
-          <ns3:alertCLocationCountryCode>8</ns3:alertCLocationCountryCode>
-          <ns3:alertCLocationTableNumber>6.14</ns3:alertCLocationTableNumber>
-          <ns3:alertCLocationTableVersion>A</ns3:alertCLocationTableVersion>
-          <ns3:alertCDirection>
-            <ns3:alertCDirectionCoded>positive</ns3:alertCDirectionCoded>
-            <ns3:alertCAffectedDirection>aligned</ns3:alertCAffectedDirection>
-          </ns3:alertCDirection>
-          <ns3:alertCMethod4PrimaryPointLocation>
-            <ns3:alertCLocation>
-              <ns3:specificLocation>9373</ns3:specificLocation>
-            </ns3:alertCLocation>
-            <ns3:offsetDistance>
-              <ns3:offsetDistance>682</ns3:offsetDistance>
-            </ns3:offsetDistance>
-          </ns3:alertCMethod4PrimaryPointLocation>
-          <ns3:alertCMethod4SecondaryPointLocation>
-            <ns3:alertCLocation>
-              <ns3:specificLocation>9365</ns3:specificLocation>
-            </ns3:alertCLocation>
-            <ns3:offsetDistance>
-              <ns3:offsetDistance>2718</ns3:offsetDistance>
-            </ns3:offsetDistance>
-          </ns3:alertCMethod4SecondaryPointLocation>
-        </ns3:alertCLinear>
-      </ns3:location>
-    </ns3:locationContainedInItinerary>
+  <ns0:locationReference xsi:type="loc:PointLocation">
+    <ns3:supplementaryPositionalDescription>
+      <ns3:carriageway>
+        <ns3:carriageway>mainCarriageway</ns3:carriageway>
+      </ns3:carriageway>
+    </ns3:supplementaryPositionalDescription>
+    <ns3:pointByCoordinates>
+      <ns3:bearing>222</ns3:bearing>
+      <ns3:pointCoordinates>
+        <ns3:latitude>51.678917</ns3:latitude>
+        <ns3:longitude>4.620932</ns3:longitude>
+      </ns3:pointCoordinates>
+    </ns3:pointByCoordinates>
+    <ns3:alertCPoint xsi:type="loc:AlertCMethod4Point">
+      <ns3:alertCLocationCountryCode>8</ns3:alertCLocationCountryCode>
+      <ns3:alertCLocationTableNumber>6.14</ns3:alertCLocationTableNumber>
+      <ns3:alertCLocationTableVersion>A</ns3:alertCLocationTableVersion>
+      <ns3:alertCDirection>
+        <ns3:alertCDirectionCoded>negative</ns3:alertCDirectionCoded>
+        <ns3:alertCAffectedDirection>aligned</ns3:alertCAffectedDirection>
+      </ns3:alertCDirection>
+      <ns3:alertCMethod4PrimaryPointLocation>
+        <ns3:alertCLocation>
+          <ns3:specificLocation>7720</ns3:specificLocation>
+        </ns3:alertCLocation>
+        <ns3:offsetDistance>
+          <ns3:offsetDistance>1200</ns3:offsetDistance>
+        </ns3:offsetDistance>
+      </ns3:alertCMethod4PrimaryPointLocation>
+    </ns3:alertCPoint>
   </ns0:locationReference>
-  <ns0:abnormalTrafficType>slowTraffic</ns0:abnormalTrafficType>
-  <ns0:queueLength>5300</ns0:queueLength>
+  <ns0:_situationRecordExtension>
+    <ns0:situationRecordExtended>
+      <ns4:observationDetermination>
+        <ns4:persistenceEvidenceLevel>100</ns4:persistenceEvidenceLevel>
+        <ns4:persistenceDeterminationType>managedByAutomation</ns4:persistenceDeterminationType>
+      </ns4:observationDetermination>
+      <ns4:observationReport>
+        <ns4:knownByTmc>false</ns4:knownByTmc>
+        <ns4:isProtected>true</ns4:isProtected>
+      </ns4:observationReport>
+    </ns0:situationRecordExtended>
+  </ns0:_situationRecordExtension>
+  <ns0:accidentType>accident</ns0:accidentType>
 </ns0:situationRecord>
