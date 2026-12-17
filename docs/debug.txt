@@ -1,26 +1,26 @@
 Bron: https://opendata.ndw.nu/actueel_beeld.xml.gz
-Records per type: {'VehicleObstruction': 116, 'RoadOrCarriagewayOrLaneManagement': 516, 'SpeedManagement': 167, 'ReroutingManagement': 86, 'AbnormalTraffic': 12, 'Accident': 5, 'GeneralNetworkManagement': 7, 'GeneralObstruction': 3}
+Records per type: {'RoadOrCarriagewayOrLaneManagement': 542, 'SpeedManagement': 163, 'AbnormalTraffic': 13, 'ReroutingManagement': 102, 'VehicleObstruction': 73, 'Accident': 2, 'GeneralObstruction': 2, 'GeneralNetworkManagement': 2}
 Filter: TYPES=['AbnormalTraffic', 'Accident'] WEGEN=alle BBOX=heel NL
-Items in feed: 17
+Items in feed: 15
 
 Voorbeeld van het eerste record van dit type (ruwe XML):
-<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:AbnormalTraffic" id="RWS01_M1194886_RISK_OF_CONGESTION_D2_WWA" version="19">
-  <ns0:situationRecordCreationReference>RWS01_M1194886_RISK_OF_CONGESTION_D2</ns0:situationRecordCreationReference>
-  <ns0:situationRecordCreationTime>2026-11-04T10:49:52Z</ns0:situationRecordCreationTime>
-  <ns0:situationRecordVersionTime>2026-11-16T14:43:48Z</ns0:situationRecordVersionTime>
+<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:AbnormalTraffic" id="RWS01_M1198960_RISK_OF_CONGESTION_D2_WWA" version="31">
+  <ns0:situationRecordCreationReference>RWS01_M1198960_RISK_OF_CONGESTION_D2</ns0:situationRecordCreationReference>
+  <ns0:situationRecordCreationTime>2026-11-23T14:21:46Z</ns0:situationRecordCreationTime>
+  <ns0:situationRecordVersionTime>2026-12-15T11:16:34Z</ns0:situationRecordVersionTime>
   <ns0:probabilityOfOccurrence>probable</ns0:probabilityOfOccurrence>
   <ns0:source>
     <ns2:sourceName>
       <ns2:values>
-        <ns2:value lang="nl">MN-N [RWS Midden-Nederland District Noord]</ns2:value>
+        <ns2:value lang="nl">ZN-W [RWS Zuid-Nederland District West]</ns2:value>
       </ns2:values>
     </ns2:sourceName>
   </ns0:source>
   <ns0:validity>
     <ns2:validityStatus>definedByValidityTimeSpec</ns2:validityStatus>
     <ns2:validityTimeSpecification>
-      <ns2:overallStartTime>2026-11-16T14:43:46Z</ns2:overallStartTime>
-      <ns2:overallEndTime>2027-01-29T14:00:00Z</ns2:overallEndTime>
+      <ns2:overallStartTime>2026-12-17T23:15:00Z</ns2:overallStartTime>
+      <ns2:overallEndTime>2026-12-18T02:15:00Z</ns2:overallEndTime>
     </ns2:validityTimeSpecification>
   </ns0:validity>
   <ns0:cause>
@@ -35,7 +35,7 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
           </ns3:carriageway>
         </ns3:supplementaryPositionalDescription>
         <ns3:gmlLineString srsName="WGS 84">
-          <ns3:posList>53.076922 5.348522 53.076629 5.347784 53.07637 5.347071 53.076088 5.346206 53.075879 5.345505 53.075729 5.344963 53.075449 5.343833 53.075299 5.343141 53.075137 5.342288 53.074927 5.340978 53.074608 5.33828 53.07422 5.335472 53.072945 5.327329 53.0723 5.32349 53.071089 5.315821</ns3:posList>
+          <ns3:posList>51.574099 4.69186 51.574138 4.693599 51.574223 4.70036 51.574275 4.70187 51.574347 4.703243 51.57443 4.704055 51.574618 4.705411 51.574869 4.706791 51.575177 4.708143 51.575237 4.708531 51.57555 4.709743 51.575965 4.711088 51.576466 4.712466 51.576927 4.713579 51.577601 4.71503 51.578328 4.716408 51.579435 4.718278 51.579597 4.71861 51.579765 4.719042 51.579948 4.719675 51.580059 4.72027 51.580119 4.720872 51.58013 4.72132 51.58012 4.721681 51.580063 4.72228 51.579961 4.722849 51.579821 4.723373 51.579616 4.723925 51.579449 4.724266 51.579076 4.724828 51.578853 4.7251 51.578504 4.725423 51.57807 4.725704 51.577053 4.72621 51.576885 4.7264 51.571957 4.728581</ns3:posList>
         </ns3:gmlLineString>
       </ns3:location>
     </ns3:locationContainedInItinerary>
@@ -51,28 +51,64 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
           <ns3:alertCLocationTableNumber>6.13</ns3:alertCLocationTableNumber>
           <ns3:alertCLocationTableVersion>A</ns3:alertCLocationTableVersion>
           <ns3:alertCDirection>
-            <ns3:alertCDirectionCoded>negative</ns3:alertCDirectionCoded>
+            <ns3:alertCDirectionCoded>positive</ns3:alertCDirectionCoded>
             <ns3:alertCAffectedDirection>aligned</ns3:alertCAffectedDirection>
           </ns3:alertCDirection>
           <ns3:alertCMethod4PrimaryPointLocation>
             <ns3:alertCLocation>
-              <ns3:specificLocation>10131</ns3:specificLocation>
+              <ns3:specificLocation>21704</ns3:specificLocation>
             </ns3:alertCLocation>
             <ns3:offsetDistance>
-              <ns3:offsetDistance>9700</ns3:offsetDistance>
+              <ns3:offsetDistance>1059</ns3:offsetDistance>
             </ns3:offsetDistance>
           </ns3:alertCMethod4PrimaryPointLocation>
           <ns3:alertCMethod4SecondaryPointLocation>
             <ns3:alertCLocation>
-              <ns3:specificLocation>10133</ns3:specificLocation>
+              <ns3:specificLocation>21672</ns3:specificLocation>
             </ns3:alertCLocation>
             <ns3:offsetDistance>
-              <ns3:offsetDistance>100</ns3:offsetDistance>
+              <ns3:offsetDistance>700</ns3:offsetDistance>
             </ns3:offsetDistance>
           </ns3:alertCMethod4SecondaryPointLocation>
         </ns3:alertCLinear>
       </ns3:location>
     </ns3:locationContainedInItinerary>
-  </ns0:locationReference>
-  <ns0:abnormalTrafficType>stationaryTraffic</ns0:abnormalTrafficType>
-</ns0:situationRecord>
+    <ns3:locationContainedInItinerary index="2">
+      <ns3:location xsi:type="loc:SingleRoadLinearLocation">
+        <ns3:supplementaryPositionalDescription>
+          <ns3:carriageway>
+            <ns3:carriageway>connectingCarriageway</ns3:carriageway>
+          </ns3:carriageway>
+        </ns3:supplementaryPositionalDescription>
+        <ns3:alertCLinear xsi:type="loc:AlertCMethod4Linear">
+          <ns3:alertCLocationCountryCode>8</ns3:alertCLocationCountryCode>
+          <ns3:alertCLocationTableNumber>6.13</ns3:alertCLocationTableNumber>
+          <ns3:alertCLocationTableVersion>A</ns3:alertCLocationTableVersion>
+          <ns3:alertCDirection>
+            <ns3:alertCDirectionCoded>positive</ns3:alertCDirectionCoded>
+            <ns3:alertCAffectedDirection>aligned</ns3:alertCAffectedDirection>
+          </ns3:alertCDirection>
+          <ns3:alertCMethod4PrimaryPointLocation>
+            <ns3:alertCLocation>
+              <ns3:specificLocation>9663</ns3:specificLocation>
+            </ns3:alertCLocation>
+            <ns3:offsetDistance>
+              <ns3:offsetDistance>31</ns3:offsetDistance>
+            </ns3:offsetDistance>
+          </ns3:alertCMethod4PrimaryPointLocation>
+          <ns3:alertCMethod4SecondaryPointLocation>
+            <ns3:alertCLocation>
+              <ns3:specificLocation>9663</ns3:specificLocation>
+            </ns3:alertCLocation>
+            <ns3:offsetDistance>
+              <ns3:offsetDistance>0</ns3:offsetDistance>
+            </ns3:offsetDistance>
+          </ns3:alertCMethod4SecondaryPointLocation>
+        </ns3:alertCLinear>
+      </ns3:location>
+    </ns3:locationContainedInItinerary>
+    <ns3:locationContainedInItinerary index="3">
+      <ns3:location xsi:type="loc:SingleRoadLinearLocation">
+        <ns3:supplementaryPositionalDescription>
+          <ns3:carriageway>
+        
