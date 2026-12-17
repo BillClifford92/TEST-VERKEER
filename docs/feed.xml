@@ -4,7 +4,7 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Wed, 16 Dec 2026 23:32:48 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:29:29 +0000</lastBuildDate>
 <ttl>10</ttl>
 <item>
 <title>Onbekende weg</title>
@@ -17,13 +17,6 @@
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1192071_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 19:28:21 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1196758_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
 </item>
@@ -31,36 +24,8 @@
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1192064_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 18:50:28 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1204939_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 20:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1195140_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 22:59:54 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1187551_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Wed, 02 Dec 2026 10:38:00 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1192072_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 19:50:09 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -87,29 +52,8 @@
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1192070_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 19:27:31 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1140266_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Thu, 23 Jul 2026 18:11:11 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1195139_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 22:59:32 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1192073_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 19:55:36 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -145,13 +89,6 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1138543_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Mon, 01 Jun 2026 01:12:06 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">RWS01_M1192062_RISK_OF_CONGESTION_D2_WWA</guid>
-<pubDate>Wed, 16 Dec 2026 18:32:09 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
