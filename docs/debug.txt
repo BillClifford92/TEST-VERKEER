@@ -1,12 +1,12 @@
 Bron: https://opendata.ndw.nu/actueel_beeld.xml.gz
-Records per type: {'RoadOrCarriagewayOrLaneManagement': 338, 'VehicleObstruction': 74, 'SpeedManagement': 89, 'ReroutingManagement': 50, 'Accident': 10, 'AbnormalTraffic': 11, 'GeneralObstruction': 8, 'GeneralNetworkManagement': 7, 'MaintenanceWorks': 1}
+Records per type: {'RoadOrCarriagewayOrLaneManagement': 317, 'SpeedManagement': 84, 'Accident': 1, 'ReroutingManagement': 50, 'AbnormalTraffic': 8, 'VehicleObstruction': 45, 'GeneralObstruction': 3, 'GeneralNetworkManagement': 4}
 Filter: TYPES=['AbnormalTraffic', 'Accident'] WEGEN=alle BBOX=heel NL
-Items in feed: 21
+Items in feed: 9
 
 Voorbeeld van het eerste record van dit type (ruwe XML):
-<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/situationRecordExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:Accident" id="NDW06_28eb0ed4-c897-4877-936d-3656fcfd7695_1" version="1">
-  <ns0:situationRecordCreationTime>2026-12-18T20:13:35.671276327Z</ns0:situationRecordCreationTime>
-  <ns0:situationRecordVersionTime>2026-12-18T20:13:35.671276327Z</ns0:situationRecordVersionTime>
+<ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:ns4="http://datex2.eu/schema/3/situationRecordExtension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:Accident" id="NDW06_5d5be71d-2f9f-4a0e-8fdd-8d5aa618ea4a_1" version="4">
+  <ns0:situationRecordCreationTime>2026-12-18T23:21:54.951995471Z</ns0:situationRecordCreationTime>
+  <ns0:situationRecordVersionTime>2026-12-18T23:47:45.631460406Z</ns0:situationRecordVersionTime>
   <ns0:probabilityOfOccurrence>certain</ns0:probabilityOfOccurrence>
   <ns0:safetyRelatedMessage>true</ns0:safetyRelatedMessage>
   <ns0:source>
@@ -19,20 +19,20 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
   <ns0:validity>
     <ns2:validityStatus>definedByValidityTimeSpec</ns2:validityStatus>
     <ns2:validityTimeSpecification>
-      <ns2:overallStartTime>2026-12-18T20:13:35.671276327Z</ns2:overallStartTime>
+      <ns2:overallStartTime>2026-12-18T23:21:54.951995471Z</ns2:overallStartTime>
     </ns2:validityTimeSpecification>
   </ns0:validity>
   <ns0:locationReference xsi:type="loc:PointLocation">
     <ns3:supplementaryPositionalDescription>
       <ns3:carriageway>
-        <ns3:carriageway>mainCarriageway</ns3:carriageway>
+        <ns3:carriageway>exitSlipRoad</ns3:carriageway>
       </ns3:carriageway>
     </ns3:supplementaryPositionalDescription>
     <ns3:pointByCoordinates>
-      <ns3:bearing>335</ns3:bearing>
+      <ns3:bearing>163</ns3:bearing>
       <ns3:pointCoordinates>
-        <ns3:latitude>53.339336</ns3:latitude>
-        <ns3:longitude>6.510483</ns3:longitude>
+        <ns3:latitude>52.111355</ns3:latitude>
+        <ns3:longitude>4.68008</ns3:longitude>
       </ns3:pointCoordinates>
     </ns3:pointByCoordinates>
     <ns3:alertCPoint xsi:type="loc:AlertCMethod4Point">
@@ -40,15 +40,15 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
       <ns3:alertCLocationTableNumber>6.14</ns3:alertCLocationTableNumber>
       <ns3:alertCLocationTableVersion>A</ns3:alertCLocationTableVersion>
       <ns3:alertCDirection>
-        <ns3:alertCDirectionCoded>negative</ns3:alertCDirectionCoded>
+        <ns3:alertCDirectionCoded>positive</ns3:alertCDirectionCoded>
         <ns3:alertCAffectedDirection>aligned</ns3:alertCAffectedDirection>
       </ns3:alertCDirection>
       <ns3:alertCMethod4PrimaryPointLocation>
         <ns3:alertCLocation>
-          <ns3:specificLocation>14715</ns3:specificLocation>
+          <ns3:specificLocation>10665</ns3:specificLocation>
         </ns3:alertCLocation>
         <ns3:offsetDistance>
-          <ns3:offsetDistance>312</ns3:offsetDistance>
+          <ns3:offsetDistance>100</ns3:offsetDistance>
         </ns3:offsetDistance>
       </ns3:alertCMethod4PrimaryPointLocation>
     </ns3:alertCPoint>
@@ -56,7 +56,7 @@ Voorbeeld van het eerste record van dit type (ruwe XML):
   <ns0:_situationRecordExtension>
     <ns0:situationRecordExtended>
       <ns4:observationDetermination>
-        <ns4:persistenceEvidenceLevel>40</ns4:persistenceEvidenceLevel>
+        <ns4:persistenceEvidenceLevel>80</ns4:persistenceEvidenceLevel>
         <ns4:persistenceDeterminationType>managedByAutomation</ns4:persistenceDeterminationType>
       </ns4:observationDetermination>
       <ns4:observationReport>
