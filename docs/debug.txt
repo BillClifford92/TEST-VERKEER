@@ -1,5 +1,5 @@
 Bron: https://opendata.ndw.nu/actueel_beeld.xml.gz
-Records per type: {'RoadOrCarriagewayOrLaneManagement': 280, 'SpeedManagement': 70, 'GeneralObstruction': 5, 'ReroutingManagement': 32, 'VehicleObstruction': 42, 'AbnormalTraffic': 7, 'PoorEnvironmentConditions': 1}
+Records per type: {'RoadOrCarriagewayOrLaneManagement': 255, 'SpeedManagement': 67, 'ReroutingManagement': 25, 'AbnormalTraffic': 7, 'GeneralNetworkManagement': 2, 'GeneralObstruction': 1, 'VehicleObstruction': 19, 'PoorEnvironmentConditions': 1}
 Filter: TYPES=['AbnormalTraffic', 'Accident'] WEGEN=alle BBOX=heel NL
 Items in feed: 7
 
