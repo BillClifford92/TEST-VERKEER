@@ -4,14 +4,56 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Wed, 23 Dec 2026 01:07:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:10:33 +0000</lastBuildDate>
 <ttl>10</ttl>
+<item>
+<title>Onbekende weg | 3,8 km | +11 min</title>
+<description>stationaryTraffic</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NLRWS_0005609461_1</guid>
+<pubDate>Wed, 23 Dec 2026 06:15:22 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | 3,1 km | +7 min</title>
+<description>slowTraffic</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NLRWS_0005609468_1</guid>
+<pubDate>Wed, 23 Dec 2026 07:04:25 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | 2,0 km | +6 min</title>
+<description>stationaryTraffic</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NLRWS_0005609469_1</guid>
+<pubDate>Wed, 23 Dec 2026 07:08:24 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_c4bd6e3c-d1ac-4469-8d34-715fca5c4bb9_1</guid>
+<pubDate>Wed, 23 Dec 2026 07:09:30 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_9000528a-c247-4479-ba6a-cf8a4177ccf0_1</guid>
+<pubDate>Wed, 23 Dec 2026 06:50:09 +0000</pubDate>
+</item>
 <item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1194886_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Mon, 16 Nov 2026 14:43:46 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_4d0b402e-c588-487d-8ff5-342ee2e785c4_1</guid>
+<pubDate>Wed, 23 Dec 2026 06:40:33 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -28,11 +70,32 @@
 <pubDate>Thu, 23 Jul 2026 18:11:11 +0000</pubDate>
 </item>
 <item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_4821c5f3-4951-4d8d-9c96-77a1e7758f36_1</guid>
+<pubDate>Wed, 23 Dec 2026 06:51:50 +0000</pubDate>
+</item>
+<item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1174597_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Fri, 02 Oct 2026 12:49:10 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_2c95084e-bb9b-400e-a712-96af6e91a968_1</guid>
+<pubDate>Wed, 23 Dec 2026 06:45:30 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_6e23c25d-de91-4f3e-85e5-f099941cb686_1</guid>
+<pubDate>Wed, 23 Dec 2026 06:21:30 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -54,6 +117,13 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1138543_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Mon, 01 Jun 2026 01:12:06 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_3bbce920-7cc1-4248-94fd-e3e7b3d28c60_2</guid>
+<pubDate>Wed, 23 Dec 2026 06:50:33 +0000</pubDate>
 </item>
 </channel>
 </rss>
