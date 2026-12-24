@@ -4,7 +4,7 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Wed, 23 Dec 2026 20:23:08 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:35:58 +0000</lastBuildDate>
 <ttl>10</ttl>
 <item>
 <title>Onbekende weg</title>
@@ -14,32 +14,11 @@
 <pubDate>Mon, 16 Nov 2026 14:43:46 +0000</pubDate>
 </item>
 <item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_70fb4a3d-4e25-46a6-97df-3d3a6dd976b9_2</guid>
-<pubDate>Wed, 23 Dec 2026 20:05:30 +0000</pubDate>
-</item>
-<item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1187551_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Wed, 02 Dec 2026 10:38:00 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_41d7fa0c-8c57-4113-af63-5571dab5e9f0_2</guid>
-<pubDate>Wed, 23 Dec 2026 20:12:32 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_41b675c0-c80d-4fa9-b0b0-5bc324f6c8d9_1</guid>
-<pubDate>Wed, 23 Dec 2026 16:39:30 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -80,8 +59,8 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_eeaca535-e29a-4774-8bc7-95b30bc89d12_3</guid>
-<pubDate>Wed, 23 Dec 2026 19:03:30 +0000</pubDate>
+<guid isPermaLink="false">NDW06_4aeaead8-6d65-4f06-9c13-e21d609751e7_1</guid>
+<pubDate>Wed, 23 Dec 2026 23:53:30 +0000</pubDate>
 </item>
 </channel>
 </rss>
