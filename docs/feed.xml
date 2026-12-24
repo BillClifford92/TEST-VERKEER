@@ -4,7 +4,7 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Thu, 24 Dec 2026 00:35:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:40:12 +0000</lastBuildDate>
 <ttl>10</ttl>
 <item>
 <title>Onbekende weg</title>
@@ -35,6 +35,13 @@
 <pubDate>Fri, 02 Oct 2026 12:49:10 +0000</pubDate>
 </item>
 <item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_0b17e905-ed71-4146-91ae-42b8e3f553ef_2</guid>
+<pubDate>Thu, 24 Dec 2026 05:47:30 +0000</pubDate>
+</item>
+<item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
@@ -54,13 +61,6 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1138543_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Mon, 01 Jun 2026 01:12:06 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_4aeaead8-6d65-4f06-9c13-e21d609751e7_1</guid>
-<pubDate>Wed, 23 Dec 2026 23:53:30 +0000</pubDate>
 </item>
 </channel>
 </rss>
