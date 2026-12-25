@@ -1,7 +1,7 @@
 Bron: https://opendata.ndw.nu/actueel_beeld.xml.gz
-Records per type: {'RoadOrCarriagewayOrLaneManagement': 244, 'VehicleObstruction': 39, 'SpeedManagement': 67, 'ReroutingManagement': 24, 'AbnormalTraffic': 7, 'GeneralNetworkManagement': 1, 'Accident': 3, 'GeneralObstruction': 3}
+Records per type: {'RoadOrCarriagewayOrLaneManagement': 245, 'SpeedManagement': 67, 'ReroutingManagement': 24, 'AbnormalTraffic': 7, 'VehicleObstruction': 30, 'Accident': 2, 'GeneralObstruction': 2, 'GeneralNetworkManagement': 1}
 Filter: TYPES=['AbnormalTraffic', 'Accident'] WEGEN=alle BBOX=heel NL
-Items in feed: 10
+Items in feed: 9
 
 Voorbeeld van het eerste record van dit type (ruwe XML):
 <ns0:situationRecord xmlns:ns0="http://datex2.eu/schema/3/situation" xmlns:ns2="http://datex2.eu/schema/3/common" xmlns:ns3="http://datex2.eu/schema/3/locationReferencing" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="sit:AbnormalTraffic" id="RWS01_M1194886_RISK_OF_CONGESTION_D2_WWA" version="19">
