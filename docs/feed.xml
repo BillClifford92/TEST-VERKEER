@@ -4,14 +4,35 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Sat, 26 Dec 2026 03:13:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:07:37 +0000</lastBuildDate>
 <ttl>10</ttl>
+<item>
+<title>Onbekende weg | 2,2 km | +11 min</title>
+<description>stationaryTraffic</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NLRWS_0005610045_1</guid>
+<pubDate>Sat, 26 Dec 2026 09:50:23 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | 2,1 km | +8 min</title>
+<description>stationaryTraffic</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NLRWS_0005610047_1</guid>
+<pubDate>Sat, 26 Dec 2026 09:59:25 +0000</pubDate>
+</item>
 <item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1194886_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Mon, 16 Nov 2026 14:43:46 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_d88ebad9-3c9c-4b2b-a6f7-7e142b223cf6_1</guid>
+<pubDate>Sat, 26 Dec 2026 09:33:12 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -26,6 +47,13 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1140266_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Thu, 23 Jul 2026 18:11:11 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_4942a002-350e-4623-8286-8416d2c50fe3_1</guid>
+<pubDate>Sat, 26 Dec 2026 10:03:30 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
