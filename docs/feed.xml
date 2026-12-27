@@ -4,8 +4,15 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Sun, 27 Dec 2026 02:53:53 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:42:16 +0000</lastBuildDate>
 <ttl>10</ttl>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_3d636f9a-89a8-4a80-ab66-eab254aec38d_1</guid>
+<pubDate>Sun, 27 Dec 2026 09:36:40 +0000</pubDate>
+</item>
 <item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
