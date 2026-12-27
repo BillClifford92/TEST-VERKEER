@@ -4,22 +4,8 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Sun, 27 Dec 2026 16:39:52 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 20:59:51 +0000</lastBuildDate>
 <ttl>10</ttl>
-<item>
-<title>Onbekende weg | 1,9 km | +12 min</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NLRWS_0005610492_1</guid>
-<pubDate>Sun, 27 Dec 2026 16:28:26 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | 1,6 km | +12 min</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NLRWS_0005610480_1</guid>
-<pubDate>Sun, 27 Dec 2026 14:37:26 +0000</pubDate>
-</item>
 <item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
@@ -31,8 +17,22 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_d026189f-00a4-476a-8dc4-50fdbb19481d_1</guid>
-<pubDate>Sun, 27 Dec 2026 15:37:33 +0000</pubDate>
+<guid isPermaLink="false">NDW06_e79db5c1-b012-4f52-9bad-07ad680d6806_1</guid>
+<pubDate>Sun, 27 Dec 2026 20:39:32 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_ad2f4500-aaa5-4fed-97d1-f865eac160c9_1</guid>
+<pubDate>Sun, 27 Dec 2026 20:29:30 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_32c5738e-5df0-44ae-824a-e0637f01eeb9_1</guid>
+<pubDate>Sun, 27 Dec 2026 20:50:30 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -45,8 +45,15 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_e8c590cc-b40e-4162-9667-e81293669743_1</guid>
-<pubDate>Sun, 27 Dec 2026 16:26:32 +0000</pubDate>
+<guid isPermaLink="false">NDW06_513a95fe-3f8c-42f0-a249-627dad758bf9_1</guid>
+<pubDate>Sun, 27 Dec 2026 20:31:00 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_dfe37edc-cc25-4215-9dd8-df297de7a015_1</guid>
+<pubDate>Sun, 27 Dec 2026 20:38:35 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -87,8 +94,8 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_2dd5eb90-955c-4a8a-b0b2-ae814978e54b_1</guid>
-<pubDate>Sun, 27 Dec 2026 16:26:30 +0000</pubDate>
+<guid isPermaLink="false">NDW06_cb35536d-a2fb-4e7c-a6f6-005e5923296d_2</guid>
+<pubDate>Sun, 27 Dec 2026 19:57:33 +0000</pubDate>
 </item>
 </channel>
 </rss>
