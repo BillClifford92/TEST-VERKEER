@@ -4,15 +4,8 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Thu, 31 Dec 2026 11:38:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 18:59:46 +0000</lastBuildDate>
 <ttl>10</ttl>
-<item>
-<title>Onbekende weg | 2,3 km | +13 min</title>
-<description>stationaryTraffic</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NLRWS_0005611627_1</guid>
-<pubDate>Thu, 31 Dec 2026 11:34:27 +0000</pubDate>
-</item>
 <item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
@@ -24,8 +17,8 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_23c1b63c-b59e-4da8-be15-f6bd31d53f0d_1</guid>
-<pubDate>Thu, 31 Dec 2026 11:19:30 +0000</pubDate>
+<guid isPermaLink="false">NDW06_3c7620bd-155b-4151-901d-0cbba0d71581_1</guid>
+<pubDate>Thu, 31 Dec 2026 18:17:12 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -33,6 +26,13 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1187551_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Wed, 02 Dec 2026 10:38:00 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_c736e2f2-b78a-482f-881e-829292b7c268_1</guid>
+<pubDate>Thu, 31 Dec 2026 18:20:30 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -45,15 +45,8 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_f9b889fb-85bb-4941-b2ab-eaa0487552c2_1</guid>
-<pubDate>Thu, 31 Dec 2026 11:21:30 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_3b3da356-7a1c-4a2c-917d-9f3535f9bc38_1</guid>
-<pubDate>Thu, 31 Dec 2026 10:46:30 +0000</pubDate>
+<guid isPermaLink="false">NDW06_1f91df9f-0756-4b19-8e9e-e8fce2494043_1</guid>
+<pubDate>Thu, 31 Dec 2026 18:54:30 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -61,6 +54,13 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1174597_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Fri, 02 Oct 2026 12:49:10 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_48db340b-8e3b-4d3b-8ad5-3cc423fcd0e8_1</guid>
+<pubDate>Thu, 31 Dec 2026 18:43:33 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -82,27 +82,6 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1138543_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Mon, 01 Jun 2026 01:12:06 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_fb86295a-6bcb-4c1e-aa24-b30afac78c78_1</guid>
-<pubDate>Thu, 31 Dec 2026 11:09:30 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_7011005e-5636-42fc-b86c-c189ee24984e_1</guid>
-<pubDate>Thu, 31 Dec 2026 11:28:30 +0000</pubDate>
-</item>
-<item>
-<title>Onbekende weg | Accident</title>
-<description>Accident</description>
-<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_2e2a2950-0fce-457e-af4c-90a7d0378daa_2</guid>
-<pubDate>Thu, 31 Dec 2026 11:25:30 +0000</pubDate>
 </item>
 </channel>
 </rss>
