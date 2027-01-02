@@ -4,8 +4,22 @@
 <title>Actuele files (NDW open data)</title>
 <link>https://opendata.ndw.nu/</link>
 <description>Automatisch gegenereerd uit NDW actueel_beeld</description>
-<lastBuildDate>Sat, 02 Jan 2027 09:14:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:19:52 +0000</lastBuildDate>
 <ttl>10</ttl>
+<item>
+<title>Onbekende weg | 1,5 km | +12 min</title>
+<description>stationaryTraffic</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NLRWS_0005611812_1</guid>
+<pubDate>Sat, 02 Jan 2027 11:06:25 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_1890b3a9-7a48-46d4-8acd-254842fdcd69_1</guid>
+<pubDate>Sat, 02 Jan 2027 16:07:30 +0000</pubDate>
+</item>
 <item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
@@ -17,8 +31,15 @@
 <title>Onbekende weg | Accident</title>
 <description>Accident</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
-<guid isPermaLink="false">NDW06_1ba5fd35-8078-46a8-b6e3-512f59eee8ec_1</guid>
-<pubDate>Sat, 02 Jan 2027 08:53:18 +0000</pubDate>
+<guid isPermaLink="false">NDW06_10efcaac-f897-4bce-80ed-d62b82f1ac2e_1</guid>
+<pubDate>Sat, 02 Jan 2027 16:07:55 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_e0875529-ca7c-4887-9989-e00e3a8917b6_1</guid>
+<pubDate>Sat, 02 Jan 2027 15:53:30 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -28,6 +49,13 @@
 <pubDate>Wed, 02 Dec 2026 10:38:00 +0000</pubDate>
 </item>
 <item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_d18ce85f-31e4-4c9f-bf9d-6ebd89076b37_1</guid>
+<pubDate>Sat, 02 Jan 2027 15:48:16 +0000</pubDate>
+</item>
+<item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
@@ -35,11 +63,32 @@
 <pubDate>Thu, 23 Jul 2026 18:11:11 +0000</pubDate>
 </item>
 <item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_3230055e-51a6-4bfe-86a0-570c52c1c97c_1</guid>
+<pubDate>Sat, 02 Jan 2027 16:06:30 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_80049c46-19ba-42ce-89d3-cb231e5f66fc_1</guid>
+<pubDate>Sat, 02 Jan 2027 16:00:32 +0000</pubDate>
+</item>
+<item>
 <title>Onbekende weg</title>
 <description>stationaryTraffic</description>
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1174597_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Fri, 02 Oct 2026 12:49:10 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_6b12dcfe-60d4-445e-bcc0-9fafec8d3497_1</guid>
+<pubDate>Sat, 02 Jan 2027 15:57:32 +0000</pubDate>
 </item>
 <item>
 <title>Onbekende weg</title>
@@ -61,6 +110,13 @@
 <link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
 <guid isPermaLink="false">RWS01_M1138543_RISK_OF_CONGESTION_D2_WWA</guid>
 <pubDate>Mon, 01 Jun 2026 01:12:06 +0000</pubDate>
+</item>
+<item>
+<title>Onbekende weg | Accident</title>
+<description>Accident</description>
+<link>https://www.rijkswaterstaat.nl/wegen/verkeersinformatie</link>
+<guid isPermaLink="false">NDW06_039f7974-9458-45c3-8c14-bdcf4b486d56_1</guid>
+<pubDate>Sat, 02 Jan 2027 16:17:30 +0000</pubDate>
 </item>
 </channel>
 </rss>
